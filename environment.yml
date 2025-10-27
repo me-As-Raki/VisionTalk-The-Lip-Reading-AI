@@ -1,0 +1,44 @@
+name: 3dcvt_env
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy=2.2.6
+  - pytorch=2.5.1
+  - torchvision=0.20.1
+  - torchaudio=2.5.1
+  - ffmpeg
+  - scikit-learn=1.7.1
+  - matplotlib=3.10.0
+  - pip:
+      - opencv-python==4.10.0.84
+      - pillow==11.0.0
+      - tqdm==4.67.1
+      # Optional: dlib==19.24.2
+      # Optional: mediapipe
+name: 3dcvt_env
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy=2.2.6
+  - pytorch=2.5.1
+  - torchvision=0.20.1
+  - torchaudio=2.5.1
+  - ffmpeg
+  - scikit-learn=1.7.1
+  - matplotlib=3.10.0
+  - pip:
+      - opencv-python==4.10.0.84
+      - pillow==11.0.0
+      - tqdm==4.67.1
+      # Optional: dlib==19.24.2
+      # Optional: mediapipe

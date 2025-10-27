@@ -1,0 +1,30 @@
+# Ignore checkpoints and large data files
+checkpoints/
+*.pth
+*.pt
+*.npy
+*.npz
+*.pkl
+*.h5
+*.ckpt
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore environment and config files
+.venv/
+env/
+*.env
+*.log
+
+# Ignore temporary or local data
+.cache/
+data/
+datasets/
+logs/
+outputs/
+.DS_Store
+
+# Ignore OS junk
+Thumbs.db

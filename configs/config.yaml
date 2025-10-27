@@ -1,0 +1,45 @@
+﻿# =========================
+# 3DCvT Lip Reading Config
+# =========================
+
+# Dataset settings
+dataset:
+  root: "D:/3dcvt-data/GRID_processed"
+  image_size: 88
+  use_word_boundary: true
+
+
+
+# Model settings
+model:
+  variant: 3DCvT-I         # options: 3DCvT-I, 3DCvT-II, 3DCvT-III
+  in_channels: 1
+  hidden_dim: 512
+  num_classes: 29        # GRID dataset word count
+  use_se: true             # SE-Conv-Embedding
+
+# Training settings
+training:
+  batch_size: 8            # safe for 4GB VRAM
+  epochs: 100
+  lr: 0.001
+  optimizer: adamw
+  weight_decay: 0.01
+  label_smoothing: 0.1
+  scheduler: cosine
+  gradient_clip: 1.0
+  amp: true                # use mixed precision
+  seed: 42
+  num_workers: 4
+
+# Evaluation
+evaluation:
+  metrics: [accuracy, wer, cer]
+  topk: 5
+
+# Logging & Checkpoints
+logging:
+  log_dir: ./runs
+  save_dir: ./checkpoints
+  early_stop: true
+  patience: 10
